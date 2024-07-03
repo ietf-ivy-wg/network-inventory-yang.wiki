@@ -1,5 +1,6 @@
   * [Home](https://github.com/italobusi/test/wiki/Home)
   * [IETF 120](https://github.com/italobusi/test/wiki/ietf-120)
+    * [June 26, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-06-26)
     * [June 19, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-06-19)
     * [June 12, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-06-12)
     * [June 5, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-06-05)
