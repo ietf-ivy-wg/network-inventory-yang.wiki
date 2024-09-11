@@ -1,4 +1,4 @@
-  * [Home](https://github.com/italobusi/test/wiki/Home)
+  * [Home](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki)
   * IETF 121
     * [September 11, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-09-11)
   * IETF 120
