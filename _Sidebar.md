@@ -1,5 +1,6 @@
   * [Home](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki)
   * IETF 121
+    * [September 18, 2024](https://https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-09-11)
     * [September 11, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-09-11)
   * IETF 120
     * [June 26, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-06-26)

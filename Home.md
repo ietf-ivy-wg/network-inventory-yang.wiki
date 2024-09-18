@@ -14,7 +14,7 @@ The contributors on this draft have  weekly informal conference calls every two 
 Date | Type | Status | Minutes 
 ---|---|---|---
 2024-09-11 | Weekly | Done | [September 11, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-09-11)
-2024-09-18 | Weekly | Confirmed | [September 18, 2024 (Draft)](https://demo.hedgedoc.org/yQtJihxARkqcwRXvkHpqDA)
+2024-09-18 | Weekly | Confirmed | [September 18, 2024](https://https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-09-11)
 2024-09-25 | Weekly | Confirmed
 2024-10-02 | Weekly | Confirmed
 2024-10-09 | Weekly | Planned
