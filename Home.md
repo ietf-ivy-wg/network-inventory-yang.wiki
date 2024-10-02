@@ -16,9 +16,9 @@ Date | Type | Status | Minutes
 2024-09-11 | Weekly | Done | [September 11, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-09-11)
 2024-09-18 | Weekly | Confirmed | [September 18, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-09-18)
 2024-09-25 | Weekly | Confirmed | [September 25, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-09-25)
-2024-10-02 | Weekly | Confirmed
-2024-10-09 | Weekly | Planned
-2024-10-16 | Weekly | Planned
+2024-10-02 | Weekly | Confirmed | [October 2, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-10-02)
+2024-10-09 | Weekly | Confirmed
+2024-10-16 | Weekly | Confirmed
 
 ### IETF 120 Preparation
 
