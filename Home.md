@@ -4,15 +4,15 @@ Welcome to the Wiki page for the [draft-ietf-ivy-network-inventory-yang](https:/
 
 ## Weekly Calls
 
-The contributors on this draft have  weekly informal conference calls every two weeks at 4pm CEST, from April 10, 2024:
+The contributors on this draft have  weekly informal conference calls every two weeks at 4pm CET, from April 10, 2024:
 - [IVY WG Announcement](https://mailarchive.ietf.org/arch/msg/inventory-yang/6M8fz7jGxGFVuZ30LoaSexBHIl4/)
 - [Add to Calendar](https://ietf.webex.com/ietf/j.php?MTID=maadfd7ec434e98f7cf45172e25fa0770)
 - [Join Meeting](https://ietf.webex.com/ietf/j.php?MTID=me737445c78579095395e3ca22ec90b30)
 
 ### IETF 122 Preparation
 
-Date | Type | Status | Minutes 
----|---|---|---
+Date | Type | Status/Minutes 
+---|---|---
 2024-11-13 | Weekly | Cancelled
 2024-11-20 | Weekly | Confirmed
 2024-11-27 | Weekly | Planned
@@ -34,8 +34,8 @@ Date | Type | Status | Minutes
 
 ### IETF 121 Preparation
 
-Date | Type | Status | Minutes 
----|---|---|---
+Date | Type | Status/Minutes 
+---|---|---
 2024-09-11 | Weekly | [September 11, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-09-11)
 2024-09-18 | Weekly | [September 18, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-09-18)
 2024-09-25 | Weekly | [September 25, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-09-25)
@@ -47,8 +47,8 @@ Date | Type | Status | Minutes
 
 ### IETF 120 Preparation
 
-Date | Type | Status | Minutes 
----|---|---|---
+Date | Type | Status/Minutes 
+---|---|---
 2024-05-22 | Weekly | [May 22, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-05-22)
 2024-05-29 | Weekly | [May 29, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-05-29)
 2024-06-05 | Weekly | [June 5, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-06-05)
