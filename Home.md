@@ -24,7 +24,7 @@ Date | Type | Status/Minutes
 2025-01-08 | Weekly | [January 8, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-01-08)
 2025-01-15 | Weekly | Cancelled
 2025-01-22 | Weekly | [January 22, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-01-22)
-2025-01-29 | Weekly | Confirmed
+2025-01-29 | Weekly | [January 29, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-01-29)
 2025-02-05 | Weekly | Confirmed
 2025-02-12 | Weekly | Planned
 2025-02-19 | Weekly | Planned
