@@ -14,10 +14,10 @@ The contributors on this draft have  weekly informal conference calls every two 
 Date | Type | Status/Minutes 
 ---|---|---
 2025-03-26 | Weekly | Cancelled
-2025-04-02 | Weekly | Confirmed
-2025-04-09 | Weekly | Planned
-2025-04-16 | Weekly | Planned
-2025-04-23 | Weekly | Planned
+2025-04-02 | Weekly | Cancelled
+2025-04-09 | Weekly | [April 9, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-04-09)
+2025-04-16 | Weekly | Confirmed
+2025-04-23 | Weekly | Confirmed
 2025-04-30 | Weekly | Planned
 2025-05-07 | Weekly | Planned
 2025-05-14 | Weekly | Planned
