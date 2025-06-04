@@ -6,6 +6,7 @@
     * [May 7, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-05-07)
     * [May 21, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-05-21)
     * [May 28, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-05-28)
+    * [June 4, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-06-04)
   * IETF 122
     * [November 20, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-11-20)
     * [November 27, 2024](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2024-11-27)
