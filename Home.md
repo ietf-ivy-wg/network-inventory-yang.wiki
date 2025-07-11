@@ -9,6 +9,18 @@ The contributors on this draft have  weekly informal conference calls every two 
 - [Add to Calendar](https://ietf.webex.com/ietf/j.php?MTID=maadfd7ec434e98f7cf45172e25fa0770)
 - [Join Meeting](https://ietf.webex.com/ietf/j.php?MTID=me737445c78579095395e3ca22ec90b30)
 
+### IETF 124 Preparation
+
+Date | Type | Status/Minutes 
+---|---|---
+2025-07-30 | Weekly | Confirmed
+2025-07-30 | Weekly | Cancelled
+2025-08-06 | Weekly | Cancelled
+2025-08-13 | Weekly | Cancelled
+2025-08-20 | Weekly | Cancelled
+2025-08-27 | Weekly | Cancelled
+2025-09-03 | Weekly | Confirmed
+
 ### IETF 123 Preparation
 
 Date | Type | Status/Minutes 
@@ -29,9 +41,10 @@ Date | Type | Status/Minutes
 2025-06-23 | Ad-Hoc | [June 23, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-06-23)
 2025-06-25 | Weekly | Cancelled
 2025-07-02 | Weekly | [July 2, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-07-02)
-2025-07-09 | Weekly | Confirmed
+2025-07-09 | Weekly | [July 9, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-07-09)
 2025-07-16 | Weekly | Confirmed
 2025-07-23 | Weekly | Cancelled (IETF 122)
+2025-07-23 | Side meeting | To be confirmed
 
 ### IETF 122 Preparation
 
