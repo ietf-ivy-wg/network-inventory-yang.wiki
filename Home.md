@@ -42,9 +42,9 @@ Date | Type | Status/Minutes
 2025-06-25 | Weekly | Cancelled
 2025-07-02 | Weekly | [July 2, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-07-02)
 2025-07-09 | Weekly | [July 9, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-07-09)
-2025-07-16 | Weekly | Confirmed
+2025-07-16 | Weekly | [July 16, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-07-16)
 2025-07-23 | Weekly | Cancelled (IETF 122)
-2025-07-23 | Side meeting | To be confirmed
+2025-07-24 | Side meeting | To be confirmed
 
 ### IETF 122 Preparation
 
