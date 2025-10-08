@@ -9,6 +9,8 @@ The contributors on this draft have  weekly informal conference calls every two 
 - [Add to Calendar](https://ietf.webex.com/ietf/j.php?MTID=maadfd7ec434e98f7cf45172e25fa0770)
 - [Join Meeting](https://ietf.webex.com/ietf/j.php?MTID=me737445c78579095395e3ca22ec90b30)
 
+Note: the base inventory model would be ready for WG LC soon and therefore no other calls for the base inventory model are scheduled until there are comments to discuss.
+
 ### IETF 124 Preparation
 
 Date | Type | Status/Minutes 
@@ -24,10 +26,10 @@ Date | Type | Status/Minutes
 2025-09-17 | Weekly | [September 17, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-09-17)
 2025-09-24 | Weekly | Cancelled
 2025-10-01 | Weekly | [October 1, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-10-01)
-2025-10-08 | Weekly | Confirmed
-2025-10-15 | Weekly | Planned
-2025-10-22 | Weekly | Planned
-2025-10-29 | Weekly | Planned
+2025-10-08 | Weekly | [October 8, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-10-08)
+2025-10-15 | Weekly | Cancelled
+2025-10-22 | Weekly | Cancelled
+2025-10-29 | Weekly | Cancelled
 2025-11-05 | Weekly | Cancelled (IETF 124)
 
 ### IETF 123 Preparation
