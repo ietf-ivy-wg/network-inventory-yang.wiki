@@ -11,6 +11,13 @@ The contributors on this draft have  weekly informal conference calls every two 
 
 Note: the base inventory model would be ready for WG LC soon and therefore no other calls for the base inventory model are scheduled until there are comments to discuss.
 
+### IETF 125 Preparation
+
+Date | Type | Status/Minutes 
+---|---|---
+2025-11-19 | Weekly | [November 19, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-11-19)
+2025-11-26 | Weekly | To be confirmed
+
 ### IETF 124 Preparation
 
 Date | Type | Status/Minutes 
