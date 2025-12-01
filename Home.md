@@ -16,7 +16,8 @@ Note: the base inventory model would be ready for WG LC soon and therefore no ot
 Date | Type | Status/Minutes 
 ---|---|---
 2025-11-19 | Weekly | [November 19, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-11-19)
-2025-11-26 | Weekly | To be confirmed
+2025-11-26 | Weekly | Cancelled
+2025-12-03 | Weekly | To be confirmed
 
 ### IETF 124 Preparation
 
