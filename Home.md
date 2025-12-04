@@ -17,7 +17,22 @@ Date | Type | Status/Minutes
 ---|---|---
 2025-11-19 | Weekly | [November 19, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-11-19)
 2025-11-26 | Weekly | Cancelled
-2025-12-03 | Weekly | To be confirmed
+2025-12-03 | Weekly | [December 3, 2025](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2025-12-03)
+2025-12-10 | Weekly | Confirmed
+2025-12-17 | Weekly | Confirmed
+2025-12-24 | Weekly | To be confirmed
+2025-12-31 | Weekly | To be confirmed
+2026-01-07 | Weekly | To be confirmed
+2026-01-14 | Weekly | To be confirmed
+2026-01-21 | Weekly | To be confirmed
+2026-01-28 | Weekly | To be confirmed
+2026-02-04 | Weekly | To be confirmed
+2026-02-11 | Weekly | To be confirmed
+2026-02-18 | Weekly | To be confirmed
+2026-02-25 | Weekly | To be confirmed
+2026-03-04 | Weekly | To be confirmed
+2026-03-11 | Weekly | To be confirmed
+2026-03-18 | Weekly | Cancelled (IETF 125)
 
 ### IETF 124 Preparation
 
