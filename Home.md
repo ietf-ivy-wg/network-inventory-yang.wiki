@@ -9,7 +9,16 @@ The contributors on this draft have  weekly informal conference calls every two 
 - [Add to Calendar](https://ietf.webex.com/ietf/j.php?MTID=maadfd7ec434e98f7cf45172e25fa0770)
 - [Join Meeting](https://ietf.webex.com/ietf/j.php?MTID=me737445c78579095395e3ca22ec90b30)
 
-Note: the base inventory model would be ready for WG LC soon and therefore no other calls for the base inventory model are scheduled until there are comments to discuss.
+Note: the base inventory model has been submitted to IESG on February 23, 2026. The scheduled weekly calls will be used on-demand to address any comments received during the IESG processing. Ad-hoc call may also be setup, if needed.
+
+### IESG process
+
+Date | Type | Status/Minutes 
+---|---|---
+2026-04-10 | Ad-hoc | [AD review](https://github.com/ietf-ivy-wg/network-inventory-yang/issues/159#issuecomment-4224681971)
+2026-05-06 | Weekly | [AD review](https://github.com/ietf-ivy-wg/network-inventory-yang/issues/159#issuecomment-4388914942)
+2026-06-17 | Weekly | Confirmed
+2026-06-24 | Weekly | To be confirmed
 
 ### IETF 125 Preparation
 
@@ -29,10 +38,6 @@ Date | Type | Status/Minutes
 2026-02-04 | Weekly | No minutes
 2026-02-11 | Weekly | Cancelled
 2026-02-18 | Weekly | Confirmed
-2026-02-25 | Weekly | To be confirmed
-2026-03-04 | Weekly | To be confirmed
-2026-03-11 | Weekly | To be confirmed
-2026-03-18 | Weekly | Cancelled (IETF 125)
 
 ### IETF 124 Preparation
 
