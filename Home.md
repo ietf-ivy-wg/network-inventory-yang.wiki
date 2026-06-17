@@ -15,10 +15,11 @@ Note: the base inventory model has been submitted to IESG on February 23, 2026. 
 
 Date | Type | Status/Minutes 
 ---|---|---
-2026-04-10 | Ad-hoc | [AD review](https://github.com/ietf-ivy-wg/network-inventory-yang/issues/159#issuecomment-4224681971)
-2026-05-06 | Weekly | [AD review](https://github.com/ietf-ivy-wg/network-inventory-yang/issues/159#issuecomment-4388914942)
-2026-06-17 | Weekly | Confirmed
-2026-06-24 | Weekly | To be confirmed
+2026-04-10 | Ad-hoc | [April 10, 2026](https://github.com/ietf-ivy-wg/network-inventory-yang/issues/159#issuecomment-4224681971)
+2026-05-06 | Weekly | [May 6, 2026](https://github.com/ietf-ivy-wg/network-inventory-yang/issues/159#issuecomment-4388914942)
+2026-06-17 | Weekly | [June 17, 2026](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2026-06-17)
+2026-06-24 | Weekly | Confirmed
+2026-07-01 | Weekly | To be confirmed
 
 ### IETF 125 Preparation
 
