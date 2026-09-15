@@ -21,7 +21,7 @@ Date | Type | Status/Minutes
 2026-06-24 | Weekly | [June 24, 2026](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2026-06-24)
 2026-07-15 | Weekly | [July 15, 2026](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2026-07-15)
 2026-09-02 | Weekly | [September 2, 2026](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2026-09-02)
-2026-09-09 | Weekly | Confirmed
+2026-09-09 | Weekly | Cancelled
 2026-09-16 | Weekly | Cancelled
 2026-09-23 | Weekly | To be confirmed (if there are comments to discuss)
 
