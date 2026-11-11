@@ -24,7 +24,8 @@ Date | Type | Status/Minutes
 2026-10-07 | Weekly | [October 7, 2026](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2026-10-07)
 2026-10-21 | Weekly | [October 21, 2026](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2026-10-21)
 2026-10-28 | Weekly | [October 28, 2026](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2026-10-28)
-2026-11-11 | Weekly | Confirmed
+2026-11-11 | Weekly | [November 11, 2026](https://github.com/ietf-ivy-wg/network-inventory-yang/wiki/minutes-2026-11-11)
+2026-11-25 | Weekly | Confirmed
 
 ### IETF 125 Preparation
 
